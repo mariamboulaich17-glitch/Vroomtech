@@ -1,26 +1,82 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --vt-bg: #0a0a0c;
+  --vt-surface: #121216;
+  --vt-surface-elevated: #19191f;
+  --vt-border: #272730;
+  --vt-red: #e3121d;
+  --vt-red-hover: #c50f19;
+  --vt-text: #ffffff;
+  --vt-text-muted: #c7c7d1;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--vt-bg);
+  --color-foreground: var(--vt-text);
+  --font-sans: var(--font-montserrat), system-ui, -apple-system, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: var(--vt-bg);
+  color: var(--vt-text);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--vt-bg);
+  color: var(--vt-text);
+  font-family: var(--font-montserrat), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Titres identitaires VroomTech : majuscules, gras, italique */
+.vt-heading {
+  font-family: var(--font-montserrat), system-ui, sans-serif;
+  font-weight: 800;
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+}
+
+/* Focus visible cohérent pour la navigation au clavier */
+:focus-visible {
+  outline: 2px solid var(--vt-red);
+  outline-offset: 2px;
+}
+
+/* Animation légère d'apparition progressive */
+@keyframes vtFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.vt-fade-up {
+  animation: vtFadeUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Respect strict de prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .vt-fade-up {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
 }

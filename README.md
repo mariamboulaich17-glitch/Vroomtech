@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# VroomTech — Prototype Web
 
-## Getting Started
+**Slogan :** *Unleash the Horsepower*  
+**Mention importante :** *Prototype : données et prix fictifs.* Aucun paiement réel, aucune clé d'API ni envoi serveur n'est intégré.
 
-First, run the development server:
+Plateforme web marocaine de pièces automobiles dédiée :
+- aux véhicules rares ou difficiles à sourcer (ex. Dodge, Alfa Romeo) ;
+- aux passionnés de préparation auto (performance et style) ;
+- aux entreprises de préparation haut de gamme.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Prérequis & Lancement du projet
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Installer les dépendances :
+   ```bash
+   npm install
+   ```
+2. Lancer le serveur de développement :
+   ```bash
+   npm run dev
+   ```
+3. Ouvrir [http://localhost:3000](http://localhost:3000) dans votre navigateur.
+4. Compiler pour la production :
+   ```bash
+   npm run build
+   npm run start
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Architecture technique
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework :** Next.js (App Router) + TypeScript + Tailwind CSS
+- **Typographie :** `Montserrat` (normale et italique) via `next/font/google`
+- **Données fictives :** `src/data/catalog.json` (7 catégories, 6 marques, 12 produits fictifs, 3 dossiers de suivi fictifs)
+- **Panier global :** `src/context/CartContext.tsx` via React Context + persistance dans `localStorage`
+- **Images :** optimisées avec `next/image` dans `public/images/` (logo fourni + visuels studio)
+- **Accessibilité :** contraste sombre/clair élevé, `:focus-visible`, labels explicites, navigation clavier, cibles tactiles ≥ 44 px, respect de `prefers-reduced-motion`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Pages disponibles
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `/` — Accueil (Hero, recherche rapide Marque/Modèle/Motorisation/Pièce, 5 services, aperçu catalogue, section « Pour qui ? »)
+- `/catalogue` — Catalogue des 12 pièces fictives avec filtres, tri et recherche
+- `/catalogue/[slug]` — Fiche produit (galerie, compatibilités, avertissement compatibilité, option reprise)
+- `/panier` — Panier `localStorage`, mode d'installation et simulation de validation sans paiement
+- `/demande` — Formulaire de demande de pièce rare (VIN 17 caractères facultatif, validation locale, aucun envoi réseau)
+- `/suivi` — Suivi démonstratif sur 5 statuts fictifs (`Reçue`, `Recherche en cours`, `Proposition envoyée`, `Livraison`, `Installation`)
+- `/preparation` — Page préparation auto avec encart « Bientôt : exploration 3D de la voiture »
 
-## Deploy on Vercel
+## Préparation pour l'arabe (RTL)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Le code est actuellement en français uniquement, mais la structure est déjà préparée pour ajouter l'arabe (`ar`) ultérieurement :
+- `src/i18n/config.ts` définit les locales (`'fr' | 'ar'`) et `getDirection(locale)` (`'ltr' | 'rtl'`).
+- `src/i18n/fr.ts` centralise les libellés statiques afin de permettre l'ajout d'un fichier `src/i18n/ar.ts`.
+- `src/app/layout.tsx` applique dynamiquement `lang` et `dir` sur `<html>`.
+- Les styles Tailwind privilégient les propriétés logiques (`ps-`, `pe-`, `ms-`, `me-`, `start-`, `text-start`).

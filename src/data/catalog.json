@@ -1,0 +1,716 @@
+{
+  "prototypeNotice": "Prototype : données et prix fictifs",
+  "categories": [
+    {
+      "id": "freinage",
+      "name": "Freinage",
+      "description": "Kits gros freins, disques ventilés, étriers et plaquettes haute performance."
+    },
+    {
+      "id": "suspension",
+      "name": "Suspension & Châssis",
+      "description": "Combinés filetés, amortisseurs pilotés, bras et barres stabilisatrices."
+    },
+    {
+      "id": "moteur-admission",
+      "name": "Moteur & Admission",
+      "description": "Embrayages renforcés, volants moteur, refroidissement et gestion thermique."
+    },
+    {
+      "id": "echappement",
+      "name": "Échappement",
+      "description": "Lignes à valves, silencieux sport et sorties carbone ou titane."
+    },
+    {
+      "id": "jantes",
+      "name": "Jantes forgées",
+      "description": "Jantes allégées sur mesure et entraxes rares pour sportives et berlines."
+    },
+    {
+      "id": "eclairage",
+      "name": "Éclairage & Optiques",
+      "description": "Blocs optiques LED, projecteurs adaptatifs et feux arrière spécifiques."
+    },
+    {
+      "id": "carrosserie-aero",
+      "name": "Carrosserie & Aéro",
+      "description": "Lames avant, diffuseurs carbone et éléments d'origine pour modèles rares."
+    }
+  ],
+  "brands": [
+    {
+      "id": "dodge",
+      "name": "Dodge",
+      "isRareFocus": true,
+      "models": [
+        {
+          "id": "charger",
+          "name": "Charger",
+          "series": "LD (2015–2023)",
+          "engines": ["3.6L V6 Pentastar", "5.7L V8 HEMI", "6.4L V8 Scat Pack", "6.2L V8 Supercharged"]
+        },
+        {
+          "id": "challenger",
+          "name": "Challenger",
+          "series": "LC (2015–2023)",
+          "engines": ["3.6L V6 Pentastar", "5.7L V8 HEMI", "6.4L V8 R/T Scat Pack"]
+        },
+        {
+          "id": "durango",
+          "name": "Durango",
+          "series": "WD (2014–2024)",
+          "engines": ["3.6L V6", "5.7L V8 HEMI", "6.4L V8 SRT"]
+        }
+      ]
+    },
+    {
+      "id": "alfa-romeo",
+      "name": "Alfa Romeo",
+      "isRareFocus": true,
+      "models": [
+        {
+          "id": "giulia",
+          "name": "Giulia",
+          "series": "Type 952 (2016–2024)",
+          "engines": ["2.0L Turbo 200/280 ch", "2.2L JTDM", "2.9L V6 Bi-Turbo"]
+        },
+        {
+          "id": "stelvio",
+          "name": "Stelvio",
+          "series": "Type 949 (2017–2024)",
+          "engines": ["2.0L Turbo Q4", "2.2L JTDM Q4", "2.9L V6 Bi-Turbo"]
+        },
+        {
+          "id": "giulietta",
+          "name": "Giulietta",
+          "series": "Type 940 (2010–2020)",
+          "engines": ["1.4L TB MultiAir", "1.75L TBi Quadrifoglio", "2.0L JTDM"]
+        }
+      ]
+    },
+    {
+      "id": "bmw",
+      "name": "BMW",
+      "models": [
+        {
+          "id": "serie-3-g20",
+          "name": "Série 3 (G20)",
+          "series": "G20 (2019–2024)",
+          "engines": ["320d 2.0L", "330i 2.0L Turbo", "M340i 3.0L B58"]
+        },
+        {
+          "id": "m4-f82",
+          "name": "M4 (F82)",
+          "series": "F82 (2014–2020)",
+          "engines": ["3.0L Bi-Turbo S55"]
+        }
+      ]
+    },
+    {
+      "id": "audi",
+      "name": "Audi",
+      "models": [
+        {
+          "id": "s3-8y",
+          "name": "S3 / RS3",
+          "series": "8V / 8Y (2016–2024)",
+          "engines": ["2.0L TFSI EA888", "2.5L TFSI 5 cylindres"]
+        },
+        {
+          "id": "rs5-b9",
+          "name": "RS5",
+          "series": "B9 (2017–2024)",
+          "engines": ["2.9L V6 TFSI Bi-Turbo"]
+        }
+      ]
+    },
+    {
+      "id": "mercedes",
+      "name": "Mercedes-Benz",
+      "models": [
+        {
+          "id": "c43-c63",
+          "name": "Classe C AMG",
+          "series": "W205 (2015–2021)",
+          "engines": ["3.0L V6 Bi-Turbo", "4.0L V8 Bi-Turbo"]
+        },
+        {
+          "id": "a45-w177",
+          "name": "A45 S",
+          "series": "W177 (2019–2024)",
+          "engines": ["2.0L Turbo M139"]
+        }
+      ]
+    },
+    {
+      "id": "porsche",
+      "name": "Porsche",
+      "isRareFocus": true,
+      "models": [
+        {
+          "id": "macan",
+          "name": "Macan",
+          "series": "95B (2014–2024)",
+          "engines": ["2.0L Turbo", "2.9L V6 Bi-Turbo", "3.0L V6 S"]
+        },
+        {
+          "id": "911-992",
+          "name": "911 (991 / 992)",
+          "series": "991.2 / 992 (2016–2024)",
+          "engines": ["3.0L Flat-6 Bi-Turbo"]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "vt-brk-001",
+      "slug": "kit-freinage-6-pistons-dodge-charger-challenger",
+      "sku": "VT-BRK-LD01",
+      "name": "Kit freinage avant 6 pistons & disques ventilés 390 mm",
+      "categoryId": "freinage",
+      "categoryName": "Freinage",
+      "priceDh": 18900,
+      "shortCompatibility": "Dodge Charger & Challenger (5.7L / 6.4L HEMI)",
+      "description": "Ensemble complet de freinage haute endurance comprenant deux étriers monoblocs 6 pistons finition rouge haute température, deux disques bi-matière rainurés et percés 390 mm sur bol aluminium, ainsi que les durites aviation et plaquettes route/piste.",
+      "highlights": [
+        "Étriers monoblocs 6 pistons avec dissipateurs thermiques",
+        "Disques flottants percés/rainurés 390 × 34 mm sur bol aluminium",
+        "Compatibilité contrôlée par VIN avant expédition"
+      ],
+      "images": [
+        "/images/part-brake.jpg",
+        "/images/tuning-car.jpg",
+        "/images/part-wheel.jpg"
+      ],
+      "tradeInEligible": true,
+      "tradeInNote": "Reprise possible de vos étriers d'origine complets (sous réserve d'état valorisable).",
+      "compatibilities": [
+        {
+          "brandId": "dodge",
+          "brandName": "Dodge",
+          "modelId": "charger",
+          "modelName": "Charger",
+          "series": "LD (2015–2023)",
+          "engines": ["5.7L V8 HEMI", "6.4L V8 Scat Pack", "6.2L V8 Supercharged"]
+        },
+        {
+          "brandId": "dodge",
+          "brandName": "Dodge",
+          "modelId": "challenger",
+          "modelName": "Challenger",
+          "series": "LC (2015–2023)",
+          "engines": ["5.7L V8 HEMI", "6.4L V8 R/T Scat Pack"]
+        }
+      ]
+    },
+    {
+      "id": "vt-brk-002",
+      "slug": "disques-flottants-rainures-alfa-romeo-giulia-stelvio",
+      "sku": "VT-BRK-AR952",
+      "name": "Paire de disques avant flottants 360 mm + étriers sport",
+      "categoryId": "freinage",
+      "categoryName": "Freinage",
+      "priceDh": 14200,
+      "shortCompatibility": "Alfa Romeo Giulia 952 & Stelvio 949",
+      "description": "Paire de disques de frein avant ventilés sur bol anodisé noir conçue pour améliorer la constance de freinage lors des relances soutenues sur Giulia Veloce et Quadrifoglio.",
+      "highlights": [
+        "Réduction des masses non suspendues grâce au bol aluminium",
+        "Rainurage directionnel favorisant l'évacuation des gaz et poussières",
+        "Livré avec jeu de plaquettes céramiques faible poussière"
+      ],
+      "images": [
+        "/images/part-brake.jpg",
+        "/images/part-aero.jpg"
+      ],
+      "tradeInEligible": true,
+      "tradeInNote": "Étriers usagés éligibles à la reprise après inspection en atelier ou à réception.",
+      "compatibilities": [
+        {
+          "brandId": "alfa-romeo",
+          "brandName": "Alfa Romeo",
+          "modelId": "giulia",
+          "modelName": "Giulia",
+          "series": "Type 952 (2016–2024)",
+          "engines": ["2.0L Turbo 200/280 ch", "2.9L V6 Bi-Turbo"]
+        },
+        {
+          "brandId": "alfa-romeo",
+          "brandName": "Alfa Romeo",
+          "modelId": "stelvio",
+          "modelName": "Stelvio",
+          "series": "Type 949 (2017–2024)",
+          "engines": ["2.0L Turbo Q4", "2.9L V6 Bi-Turbo"]
+        }
+      ]
+    },
+    {
+      "id": "vt-sus-003",
+      "slug": "combines-filetes-reglables-alfa-romeo-giulia",
+      "sku": "VT-SUS-952R",
+      "name": "Combinés filetés monotube réglables 32 crans",
+      "categoryId": "suspension",
+      "categoryName": "Suspension & Châssis",
+      "priceDh": 13500,
+      "shortCompatibility": "Alfa Romeo Giulia (952) & BMW Série 3 (G20)",
+      "description": "Kit de 4 combinés filetés à corps fileté anodisé noir et ressorts progressifs rouges. Réglage indépendant de la hauteur de caisse et de la dureté hydraulique sur 32 positions.",
+      "highlights": [
+        "Coupelles supérieures CNC usinées pour une précision directionnelle accrue",
+        "Réglage détente/compression sur 32 clics sans démontage",
+        "Montage recommandé en garage partenaire avec géométrie"
+      ],
+      "images": [
+        "/images/part-coilover.jpg",
+        "/images/tuning-car.jpg"
+      ],
+      "tradeInEligible": true,
+      "tradeInNote": "Vos amortisseurs pilotés d'origine fonctionnels peuvent faire l'objet d'une reprise.",
+      "compatibilities": [
+        {
+          "brandId": "alfa-romeo",
+          "brandName": "Alfa Romeo",
+          "modelId": "giulia",
+          "modelName": "Giulia",
+          "series": "Type 952 (2016–2024)",
+          "engines": ["2.0L Turbo 200/280 ch", "2.2L JTDM"]
+        },
+        {
+          "brandId": "bmw",
+          "brandName": "BMW",
+          "modelId": "serie-3-g20",
+          "modelName": "Série 3 (G20)",
+          "series": "G20 (2019–2024)",
+          "engines": ["320d 2.0L", "330i 2.0L Turbo", "M340i 3.0L B58"]
+        }
+      ]
+    },
+    {
+      "id": "vt-sus-004",
+      "slug": "kit-amortisseurs-sport-dodge-charger-srt",
+      "sku": "VT-SUS-LD40",
+      "name": "Kit suspension sport châssis lourd & coupelles CNC",
+      "categoryId": "suspension",
+      "categoryName": "Suspension & Châssis",
+      "priceDh": 15400,
+      "shortCompatibility": "Dodge Charger, Challenger & Durango V6/V8",
+      "description": "Suspension calibrée spécifiquement pour le poids des plateformes américaines à moteur V8 HEMI ou V6 Pentastar. Améliore le maintien en appui sans sacrifier le confort routier.",
+      "highlights": [
+        "Tarage renforcé adapté au train avant des blocs V8 HEMI",
+        "Traitement anticorrosion multicouche pour climat côtier marocain",
+        "Silentblocs haute densité inclus"
+      ],
+      "images": [
+        "/images/part-coilover.jpg",
+        "/images/hero-car.jpg"
+      ],
+      "tradeInEligible": false,
+      "tradeInNote": "Pièce d'usure généralement non éligible à la reprise, sauf module électronique intact.",
+      "compatibilities": [
+        {
+          "brandId": "dodge",
+          "brandName": "Dodge",
+          "modelId": "charger",
+          "modelName": "Charger",
+          "series": "LD (2015–2023)",
+          "engines": ["3.6L V6 Pentastar", "5.7L V8 HEMI", "6.4L V8 Scat Pack"]
+        },
+        {
+          "brandId": "dodge",
+          "brandName": "Dodge",
+          "modelId": "challenger",
+          "modelName": "Challenger",
+          "series": "LC (2015–2023)",
+          "engines": ["3.6L V6 Pentastar", "5.7L V8 HEMI"]
+        },
+        {
+          "brandId": "dodge",
+          "brandName": "Dodge",
+          "modelId": "durango",
+          "modelName": "Durango",
+          "series": "WD (2014–2024)",
+          "engines": ["3.6L V6", "5.7L V8 HEMI"]
+        }
+      ]
+    },
+    {
+      "id": "vt-mot-005",
+      "slug": "kit-embrayage-renforce-volant-allege-giulietta-s3",
+      "sku": "VT-MOT-CL05",
+      "name": "Kit embrayage renforcé & volant moteur allégé acier",
+      "categoryId": "moteur-admission",
+      "categoryName": "Moteur & Admission",
+      "priceDh": 9800,
+      "shortCompatibility": "Alfa Romeo Giulietta 1.75 TBi & Audi S3 EA888",
+      "description": "Ensemble mécanisme renforcé, disque amorti garniture cuivre-céramique et volant moteur monomasse usiné CNC. Conçu pour encaisser des couples élevés après préparation moteur.",
+      "highlights": [
+        "Volant moteur équilibré dynamiquement pour montées en régime franches",
+        "Disque amorti limitant les vibrations en usage quotidien",
+        "Butée hydraulique neuve recommandée lors du montage"
+      ],
+      "images": [
+        "/images/part-clutch.jpg",
+        "/images/tuning-car.jpg"
+      ],
+      "tradeInEligible": true,
+      "tradeInNote": "Reprise du volant moteur bi-masse d'origine ou du mécanisme complet selon état.",
+      "compatibilities": [
+        {
+          "brandId": "alfa-romeo",
+          "brandName": "Alfa Romeo",
+          "modelId": "giulietta",
+          "modelName": "Giulietta",
+          "series": "Type 940 (2010–2020)",
+          "engines": ["1.75L TBi Quadrifoglio", "1.4L TB MultiAir"]
+        },
+        {
+          "brandId": "audi",
+          "brandName": "Audi",
+          "modelId": "s3-8y",
+          "modelName": "S3 / RS3",
+          "series": "8V / 8Y (2016–2024)",
+          "engines": ["2.0L TFSI EA888"]
+        }
+      ]
+    },
+    {
+      "id": "vt-mot-006",
+      "slug": "embrayage-bi-disque-haute-capacite-bmw-m4-dodge",
+      "sku": "VT-MOT-CL06",
+      "name": "Ensemble embrayage haute capacité & volant allégé",
+      "categoryId": "moteur-admission",
+      "categoryName": "Moteur & Admission",
+      "priceDh": 16800,
+      "shortCompatibility": "BMW M4 (F82) & Dodge Challenger V8 boîte manuelle",
+      "description": "Solution de transmission pensée pour les préparations orientées couple élevé et roulage sportif soutenu. Montage impératif en atelier équipé avec contrôle de concentricité.",
+      "highlights": [
+        "Surface de friction ventilée à dissipation thermique optimisée",
+        "Usinage de précision pour alignement parfait sur vilebrequin",
+        "Vérification obligatoire du numéro de châssis avant validation"
+      ],
+      "images": [
+        "/images/part-clutch.jpg",
+        "/images/hero-car.jpg"
+      ],
+      "tradeInEligible": true,
+      "tradeInNote": "Volant moteur d'origine valorisable après contrôle mécanique.",
+      "compatibilities": [
+        {
+          "brandId": "bmw",
+          "brandName": "BMW",
+          "modelId": "m4-f82",
+          "modelName": "M4 (F82)",
+          "series": "F82 (2014–2020)",
+          "engines": ["3.0L Bi-Turbo S55"]
+        },
+        {
+          "brandId": "dodge",
+          "brandName": "Dodge",
+          "modelId": "challenger",
+          "modelName": "Challenger",
+          "series": "LC (2015–2023)",
+          "engines": ["5.7L V8 HEMI", "6.4L V8 R/T Scat Pack"]
+        }
+      ]
+    },
+    {
+      "id": "vt-ech-007",
+      "slug": "ligne-echappement-valves-titane-diffuseur-carbone",
+      "sku": "VT-ECH-TI07",
+      "name": "Silencieux arrière à valves titane & sorties sport",
+      "categoryId": "echappement",
+      "categoryName": "Échappement",
+      "priceDh": 22500,
+      "shortCompatibility": "Porsche 911 (991/992), BMW M4 & Mercedes C AMG",
+      "description": "Silencieux arrière équipé de valves pneumatiques/électroniques pilotables permettant de conserver un niveau sonore discret en zone urbaine et de libérer la sonorité sur circuit.",
+      "highlights": [
+        "Soudures TIG et embouts titane bleui résistants aux hautes températures",
+        "Gain de masse notable sur le porte-à-faux arrière",
+        "Compatibilité capteur et faisceau vérifiée selon VIN"
+      ],
+      "images": [
+        "/images/part-exhaust.jpg",
+        "/images/tuning-car.jpg"
+      ],
+      "tradeInEligible": true,
+      "tradeInNote": "Votre ligne ou silencieux d'origine intact peut être repris contre une réduction.",
+      "compatibilities": [
+        {
+          "brandId": "porsche",
+          "brandName": "Porsche",
+          "modelId": "911-992",
+          "modelName": "911 (991 / 992)",
+          "series": "991.2 / 992 (2016–2024)",
+          "engines": ["3.0L Flat-6 Bi-Turbo"]
+        },
+        {
+          "brandId": "bmw",
+          "brandName": "BMW",
+          "modelId": "m4-f82",
+          "modelName": "M4 (F82)",
+          "series": "F82 (2014–2020)",
+          "engines": ["3.0L Bi-Turbo S55"]
+        },
+        {
+          "brandId": "mercedes",
+          "brandName": "Mercedes-Benz",
+          "modelId": "c43-c63",
+          "modelName": "Classe C AMG",
+          "series": "W205 (2015–2021)",
+          "engines": ["3.0L V6 Bi-Turbo", "4.0L V8 Bi-Turbo"]
+        }
+      ]
+    },
+    {
+      "id": "vt-ech-008",
+      "slug": "catback-sport-valves-alfa-giulia-audi-rs",
+      "sku": "VT-ECH-CB08",
+      "name": "Demi-ligne Cat-Back à valves & diffuseur arrière",
+      "categoryId": "echappement",
+      "categoryName": "Échappement",
+      "priceDh": 17900,
+      "shortCompatibility": "Alfa Romeo Giulia 2.0T/2.9 V6 & Audi RS5 B9",
+      "description": "Ligne Cat-Back en inox haute qualité avec résonateur central calibré pour éviter toute résonance désagréable à vitesse stabilisée sur autoroute.",
+      "highlights": [
+        "Pilotage des valves repris sur le sélecteur de mode de conduite",
+        "Montage sur points d'ancrage d'origine sans découpe",
+        "Contrôle des diamètres d'entrée par motorisation"
+      ],
+      "images": [
+        "/images/part-exhaust.jpg",
+        "/images/part-aero.jpg"
+      ],
+      "tradeInEligible": true,
+      "tradeInNote": "Reprise du silencieux d'origine sous réserve d'absence de corrosion perforante.",
+      "compatibilities": [
+        {
+          "brandId": "alfa-romeo",
+          "brandName": "Alfa Romeo",
+          "modelId": "giulia",
+          "modelName": "Giulia",
+          "series": "Type 952 (2016–2024)",
+          "engines": ["2.0L Turbo 200/280 ch", "2.9L V6 Bi-Turbo"]
+        },
+        {
+          "brandId": "audi",
+          "brandName": "Audi",
+          "modelId": "rs5-b9",
+          "modelName": "RS5",
+          "series": "B9 (2017–2024)",
+          "engines": ["2.9L V6 TFSI Bi-Turbo"]
+        }
+      ]
+    },
+    {
+      "id": "vt-jan-009",
+      "slug": "jantes-forgees-multi-branches-20-pouces-noir-satine",
+      "sku": "VT-JNT-FG20",
+      "name": "Jantes forgées monoblocs 20 pouces Noir Satiné (jeu de 4)",
+      "categoryId": "jantes",
+      "categoryName": "Jantes forgées",
+      "priceDh": 24900,
+      "shortCompatibility": "Entraxes 5×112, 5×115 (Dodge) & 5×110 (Alfa Romeo)",
+      "description": "Jeu de quatre jantes forgées allégées à branches dédoublées, conçues pour libérer le passage des étriers 6 pistons tout en réduisant l'inertie en rotation.",
+      "highlights": [
+        "Aluminium forgé haute résistance avec usinage du déport adapté",
+        "Dégagement interne prévu pour gros freins avant",
+        "Contrôle systématique de l'entraxe, de l'ET et de l'alésage central"
+      ],
+      "images": [
+        "/images/part-wheel.jpg",
+        "/images/tuning-car.jpg"
+      ],
+      "tradeInEligible": true,
+      "tradeInNote": "Vos jantes d'origine sans voile ni fissure peuvent être reprises en réduction.",
+      "compatibilities": [
+        {
+          "brandId": "dodge",
+          "brandName": "Dodge",
+          "modelId": "charger",
+          "modelName": "Charger",
+          "series": "LD (2015–2023)",
+          "engines": ["3.6L V6 Pentastar", "5.7L V8 HEMI", "6.4L V8 Scat Pack"]
+        },
+        {
+          "brandId": "alfa-romeo",
+          "brandName": "Alfa Romeo",
+          "modelId": "stelvio",
+          "modelName": "Stelvio",
+          "series": "Type 949 (2017–2024)",
+          "engines": ["2.0L Turbo Q4", "2.9L V6 Bi-Turbo"]
+        },
+        {
+          "brandId": "mercedes",
+          "brandName": "Mercedes-Benz",
+          "modelId": "a45-w177",
+          "modelName": "A45 S",
+          "series": "W177 (2019–2024)",
+          "engines": ["2.0L Turbo M139"]
+        }
+      ]
+    },
+    {
+      "id": "vt-ecl-010",
+      "slug": "optique-avant-led-matrix-signature-rouge-dodge-alfa",
+      "sku": "VT-ECL-LED10",
+      "name": "Bloc optique avant LED projecteur complet (côté droit / gauche)",
+      "categoryId": "eclairage",
+      "categoryName": "Éclairage & Optiques",
+      "priceDh": 8600,
+      "shortCompatibility": "Dodge Charger (LD) & Alfa Romeo Giulia / Stelvio",
+      "description": "Optique avant de remplacement à projecteur LED haute netteté avec signature diurne intégrée. Référence particulièrement recherchée en cas d'importation US/EU nécessitant une mise en conformité ou un remplacement après impact.",
+      "highlights": [
+        "Connectique d'origine Plug & Play selon version halogène ou xénon/LED",
+        "Vérification obligatoire du côté (G/D) et du calculateur via VIN",
+        "Réglage du faisceau inclus en cas d'installation partenaire"
+      ],
+      "images": [
+        "/images/part-headlight.jpg",
+        "/images/hero-car.jpg"
+      ],
+      "tradeInEligible": true,
+      "tradeInNote": "Les optiques d'origine dont les modules ballast/LED fonctionnent sont valorisables.",
+      "compatibilities": [
+        {
+          "brandId": "dodge",
+          "brandName": "Dodge",
+          "modelId": "charger",
+          "modelName": "Charger",
+          "series": "LD (2015–2023)",
+          "engines": ["3.6L V6 Pentastar", "5.7L V8 HEMI", "6.4L V8 Scat Pack"]
+        },
+        {
+          "brandId": "alfa-romeo",
+          "brandName": "Alfa Romeo",
+          "modelId": "giulia",
+          "modelName": "Giulia",
+          "series": "Type 952 (2016–2024)",
+          "engines": ["2.0L Turbo 200/280 ch", "2.2L JTDM", "2.9L V6 Bi-Turbo"]
+        }
+      ]
+    },
+    {
+      "id": "vt-ecl-011",
+      "slug": "projecteur-led-adaptatif-porsche-macan-audi-s3",
+      "sku": "VT-ECL-LED11",
+      "name": "Projecteur LED adaptatif finition fond noir",
+      "categoryId": "eclairage",
+      "categoryName": "Éclairage & Optiques",
+      "priceDh": 11400,
+      "shortCompatibility": "Porsche Macan (95B) & Audi S3 / RS3 (8Y)",
+      "description": "Bloc optique avant complet à masque interne noir satiné. Conçu pour remplacer un projecteur endommagé tout en conservant les fonctions d'éclairage directionnel d'origine.",
+      "highlights": [
+        "Lentille polycarbonate traitée anti-UV adaptée au fort ensoleillement",
+        "Boîtier étanche IP67 testé en pression",
+        "Codage électronique possible via nos ateliers partenaires"
+      ],
+      "images": [
+        "/images/part-headlight.jpg",
+        "/images/part-aero.jpg"
+      ],
+      "tradeInEligible": true,
+      "tradeInNote": "Reprise possible des calculateurs de phare d'origine non oxydés.",
+      "compatibilities": [
+        {
+          "brandId": "porsche",
+          "brandName": "Porsche",
+          "modelId": "macan",
+          "modelName": "Macan",
+          "series": "95B (2014–2024)",
+          "engines": ["2.0L Turbo", "2.9L V6 Bi-Turbo", "3.0L V6 S"]
+        },
+        {
+          "brandId": "audi",
+          "brandName": "Audi",
+          "modelId": "s3-8y",
+          "modelName": "S3 / RS3",
+          "series": "8V / 8Y (2016–2024)",
+          "engines": ["2.0L TFSI EA888", "2.5L TFSI 5 cylindres"]
+        }
+      ]
+    },
+    {
+      "id": "vt-aer-012",
+      "slug": "lame-avant-carbone-diffuseur-arriere-preparation",
+      "sku": "VT-AER-CB12",
+      "name": "Lame avant & ailettes latérales carbone véritable",
+      "categoryId": "carrosserie-aero",
+      "categoryName": "Carrosserie & Aéro",
+      "priceDh": 8900,
+      "shortCompatibility": "BMW M4 (F82), Alfa Giulia & Dodge Charger Widebody",
+      "description": "Lame de pare-chocs avant en fibre de carbone pré-imprégnée avec vernis haute brillance résistant aux gravillons. Apporte appui aérodynamique et finition atelier de préparation.",
+      "highlights": [
+        "Fibre de carbone tressée avec protection anti-UV",
+        "Ajustement contrôlé sur points de fixation inférieurs",
+        "Idéal pour projets de préparation esthétique et piste"
+      ],
+      "images": [
+        "/images/part-aero.jpg",
+        "/images/hero-car.jpg",
+        "/images/tuning-car.jpg"
+      ],
+      "tradeInEligible": false,
+      "tradeInNote": "Élément carrosserie neuf, non concerné par la reprise mécanique.",
+      "compatibilities": [
+        {
+          "brandId": "bmw",
+          "brandName": "BMW",
+          "modelId": "m4-f82",
+          "modelName": "M4 (F82)",
+          "series": "F82 (2014–2020)",
+          "engines": ["3.0L Bi-Turbo S55"]
+        },
+        {
+          "brandId": "alfa-romeo",
+          "brandName": "Alfa Romeo",
+          "modelId": "giulia",
+          "modelName": "Giulia",
+          "series": "Type 952 (2016–2024)",
+          "engines": ["2.0L Turbo 200/280 ch", "2.9L V6 Bi-Turbo"]
+        },
+        {
+          "brandId": "dodge",
+          "brandName": "Dodge",
+          "modelId": "charger",
+          "modelName": "Charger",
+          "series": "LD (2015–2023)",
+          "engines": ["6.4L V8 Scat Pack", "6.2L V8 Supercharged"]
+        }
+      ]
+    }
+  ],
+  "sampleTrackingRequests": [
+    {
+      "code": "VT-2026-0418",
+      "vehicle": "Dodge Charger LD · 5.7L V8 HEMI (2019)",
+      "partName": "Kit freinage avant 6 pistons + durites aviation",
+      "city": "Casablanca",
+      "installationMode": "Garage partenaire",
+      "tradeInRequested": true,
+      "currentStep": "installation",
+      "updatedAtLabel": "Statut fictif de démonstration",
+      "note": "Pièce vérifiée par VIN, livrée au garage partenaire pour montage et reprise des anciens étriers."
+    },
+    {
+      "code": "VT-2026-0423",
+      "vehicle": "Alfa Romeo Giulia 952 · 2.0L Turbo 280 ch (2021)",
+      "partName": "Bloc optique avant gauche LED adaptatif",
+      "city": "Rabat",
+      "installationMode": "À domicile (si possible)",
+      "tradeInRequested": true,
+      "currentStep": "proposition",
+      "updatedAtLabel": "Statut fictif de démonstration",
+      "note": "Référence exacte confirmée via le numéro VIN ; proposition tarifaire fictive prête pour validation."
+    },
+    {
+      "code": "VT-2026-0431",
+      "vehicle": "Alfa Romeo Stelvio 949 · 2.9L V6 Bi-Turbo (2020)",
+      "partName": "Capteur de pression d'admission spécifique + faisceau",
+      "city": "Marrakech",
+      "installationMode": "Sans installation",
+      "tradeInRequested": false,
+      "currentStep": "recherche",
+      "updatedAtLabel": "Statut fictif de démonstration",
+      "note": "Vérification de la compatibilité série et recherche auprès du réseau de fournisseurs spécialisés."
+    }
+  ]
+}
